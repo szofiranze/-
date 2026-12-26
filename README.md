@@ -104,7 +104,12 @@ so follow Instagram ok? good. :p
 
 ᬊ
 
-
+idk boiii
 <img width="720" height="686" alt="1000055969" src="https://github.com/user-attachments/assets/988268d2-193a-4f4a-90dc-81f3aa57099e" />
 <img width="208" height="208" alt="1000056040" src="https://github.com/user-attachments/assets/712d585c-6e5b-4a28-927e-a3f3fab6597a" />
+
+<img width="1200" height="1073" alt="1000055653" src="https://github.com/user-attachments/assets/09e70d7a-3594-4936-afbd-005849610011" />
+<img width="700" height="700" alt="1000056109" src="https://github.com/user-attachments/assets/227b2469-6897-4a91-ba73-568aa3287b28" />
+<img width="736" height="687" alt="1000055971" src="https://github.com/user-attachments/assets/af004914-7dda-409b-8d30-80d4e2fbb6dc" />
+<img width="735" height="415" alt="1000056149" src="https://github.com/user-attachments/assets/06f466f2-426d-4e5a-8350-28491f3111f9" />
 
